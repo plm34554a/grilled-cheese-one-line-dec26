@@ -6,8 +6,8 @@ from pathlib import Path
 
 LINE = (
     "Spread mayo thinly outside 2 sourdough slices; fill with 40g sharp "
-    "cheddar + 30g Gruyère grated right to the edges for lacy frico, "
-    "cook low in cast iron 3-4 min/side, lid 30s, rest 1 min."
+    "cheddar + 30g Gruyère grated to edges for frico, cook low in cast "
+    "iron 3-4 min/side till deep gold, lid 30s post-flip, rest 1 min."
 )
 
 
